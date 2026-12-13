@@ -104,14 +104,15 @@
 /* main-content section.. */
 .main-content {
   display: grid;
-  grid-template-columns: 3fr 1fr;
+  grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
   gap: 1.5rem;
   padding: 1.5rem;
 }
 .projects-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-rows: 1fr 1fr;
+  gap: 1.5rem;
 }
 .project-card {
   display: grid;
