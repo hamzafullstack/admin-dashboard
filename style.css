@@ -90,7 +90,17 @@
 .hi-text, .user-handle {
   margin: 0;
 }
-
+.header-buttons {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  align-content: center;
+  gap: 1rem;
+}
+.header-buttons > button {
+  border-radius: 9999px;
+  padding: 0.5rem 1.25rem;
+}
 
 
 /* Default safety for all SVGs & images (prevents giant SVGs) */
