@@ -42,6 +42,29 @@
   list-style: none;
   padding-left: 0;
 }
+/* layout design - header */
+.header {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+.header-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-row: 1 / 2;
+}
+.search-bar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.75rem;
+}
+.user-info {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  gap: 0.75rem;
+  justify-self: center;
+}
 /* Default safety for all SVGs & images (prevents giant SVGs) */
 svg {
   display: block;
