@@ -65,6 +65,11 @@
   gap: 0.75rem;
   justify-self: center;
 }
+.search-bar > input {
+  border-radius: 9999px;
+  border: none;
+  background-color: rgb(190, 188, 188);
+}
 /* Default safety for all SVGs & images (prevents giant SVGs) */
 svg {
   display: block;
