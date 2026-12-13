@@ -105,11 +105,17 @@
 .main-content {
   display: grid;
   grid-template-columns: 3fr 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
 }
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr;
+}
+.project-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto; /* title, description (stretch), actions bottom par */
 }
 .card-actions {
   display: grid;
