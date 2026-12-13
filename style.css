@@ -29,10 +29,18 @@
     align-items: center;
     gap: 1rem;
 }
+/* styling dashboard logo - sidebar */
+.logo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    gap: 1rem;
+}
 
 /* ul styling reseting default*/
-ul {
-    list-style: none;
+.nav-list {
+  list-style: none;
+  padding-left: 0;
 }
 /* Default safety for all SVGs & images (prevents giant SVGs) */
 svg {
