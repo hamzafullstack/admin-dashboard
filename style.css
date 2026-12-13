@@ -76,8 +76,20 @@
   grid-template-columns: 2fr 1fr;
   grid-row: 2 / 3;
 }
-
-
+.greeting-container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  justify-self: start;
+  gap: 1rem;
+}
+.greeting-text {
+  display: grid;
+  align-content: center;
+  gap: 0.25;
+}
+.hi-text, .user-handle {
+  margin: 0;
+}
 
 
 
