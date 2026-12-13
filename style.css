@@ -29,7 +29,8 @@
     align-items: center;
     gap: 1rem;
 }
-/* ul styling */
+
+/* ul styling reseting default*/
 ul {
     list-style: none;
 }
