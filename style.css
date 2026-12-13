@@ -111,6 +111,13 @@
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr;
 }
+.card-actions {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: end;
+  align-items: center;
+  gap: 1rem;
+}
 
 
 /* Default safety for all SVGs & images (prevents giant SVGs) */
