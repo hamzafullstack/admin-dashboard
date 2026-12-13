@@ -101,6 +101,13 @@
   border-radius: 9999px;
   padding: 0.5rem 1.25rem;
 }
+/* main-content section.. */
+.main-content {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+}
+
+
 
 
 /* Default safety for all SVGs & images (prevents giant SVGs) */
