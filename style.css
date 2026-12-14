@@ -133,6 +133,24 @@
   align-content: start;
   gap: 1.5rem;
 }
+.announcements-card {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+.announcement-item h4,
+.announcement-item p {
+  margin: 0;
+}
+
+.announcement-item {
+  display: grid;
+  gap: 0.25rem;
+}
+.announcement-item:not(:last-child) {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
 
 /* Default safety for all SVGs & images (prevents giant SVGs) */
 svg {
