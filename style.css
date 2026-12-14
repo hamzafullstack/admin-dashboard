@@ -125,7 +125,14 @@
   align-items: center;
   gap: 1rem;
 }
-
+/* side content section */
+.side-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto;
+  align-content: start;
+  gap: 1.5rem;
+}
 
 /* Default safety for all SVGs & images (prevents giant SVGs) */
 svg {
