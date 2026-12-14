@@ -46,6 +46,7 @@
 .header {
   display: grid;
   grid-template-rows: auto 1fr;
+  padding: 1rem 2rem;
 }
 .header-top {
   display: grid;
@@ -106,7 +107,7 @@
   display: grid;
   grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
   gap: 1.5rem;
-  padding: 1.5rem;
+  padding: 1.5rem 2rem;
 }
 .projects-grid {
   display: grid;
@@ -220,4 +221,13 @@ img {
 .avatar-lg {
   width: 68px;
   height: 68px;
+}
+/* defaults polishing */
+.project-card h3,
+.project-card p {
+  margin: 0;
+}
+
+.project-card {
+  gap: 0.5rem;
 }
