@@ -1,3 +1,43 @@
+@font-face {
+    font-family: 'VALORANT';
+    src: url('./fonts/VALORANT-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Relationship of Melodrame';
+    src: url('./fonts/RelationshipOfMelodrame.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --font-heading: 'VALORANT', sans-serif;
+    --font-accent: 'Relationship of Melodrame', Georgia, serif;
+    --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: #0f172a;
+}
+
+.logo,
+.section-title {
+    font-family: var(--font-heading);
+    letter-spacing: 0.06em;
+}
+
+.project-card h3,
+.announcement-item h4,
+.handle {
+    font-family: var(--font-accent);
+    letter-spacing: 0.02em;
+}
 /* structuring layout design in CSS Grid */
 .main-container {
     display: grid;
