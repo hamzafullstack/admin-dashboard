@@ -2,6 +2,8 @@
 
 A full-page admin dashboard layout built with HTML5 and CSS Grid as the capstone project for [The Odin Project](https://www.theodinproject.com/)'s **Intermediate HTML and CSS** course.
 
+**[Live Demo →](https://admin-dashboard-eight-bice-12.vercel.app/)**
+
 ## Previews
 
 ### Firefox View
